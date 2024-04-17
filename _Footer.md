@@ -1,0 +1,1 @@
+this is the sample footer file for wiki
